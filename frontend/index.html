@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovCareers | Official Public Service Job Portal</title>
+    <!-- CSS imports securely hitting source trees -->
+    <link rel="stylesheet" href="src/css/style.css">
+    <style>
+        .hero {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; color: white; margin-bottom: 1.5rem; letter-spacing: -0.5px;}
+        .hero p { font-size: 1.25rem; color: #e0e0e0; max-width: 650px; margin: 0 auto 2.5rem; }
+        .hero-actions { display: flex; justify-content: center; gap: 1rem; }
+        
+        .features { padding: 4.5rem 0; background: var(--surface-color); }
+        .section-title { text-align: center; font-size: 2rem; margin-bottom: 3rem; color: var(--text-primary); }
+        
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .feature-card { 
+            background: white; 
+            padding: 2.5rem 2rem; 
+            border-radius: var(--border-radius-md); 
+            border: 1px solid var(--border-color);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">GovCareers</a>
+            <ul class="nav-links">
+                <li><a href="src/pages/login.html">Sign In</a></li>
+                <li><a href="src/pages/register.html">Register Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Serve Your Community. Build Your Future.</h1>
+            <p>Access the unified portal to discover and apply for verified government positions exactly matched to your qualifications and district constraints.</p>
+            <div class="hero-actions">
+                <a href="src/pages/register.html" class="btn btn-secondary">Get Started Now</a>
+                <a href="src/pages/login.html" class="btn" style="background: rgba(255,255,255,0.2); color:white;">Applicant Login</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">How The System Works</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 style="color:var(--primary-color);">1. Smart Location Matching</h3>
+                    <p>Our backend systems immediately isolate and highlight open vacancies mapped directly to your residential district constraints.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 style="color:var(--primary-color);">2. One-Click Applications</h3>
+                    <p>Stop filling out messy forms. Submit your secure profile link and track your pipeline acceptance ratios in real-time.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 style="color:var(--primary-color);">3. Direct State Feedback</h3>
+                    <p>Administrators log remarks directly into your file allowing complete transparency over employment review operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Essential Javascript Bindings -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="src/js/supabaseClient.js"></script>
+    <script src="src/js/api.js"></script>
+    <script src="src/js/auth.js"></script>
+</body>
+</html>

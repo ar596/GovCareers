@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analytics Reports - GovCareers Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="dashboard-body admin-theme">
+    <nav class="dashboard-navbar" style="background:#1a1e23;"><div class="nav-brand">GovCareers Admin Dashboard</div><button id="adminLogoutBtn" class="btn btn-sm admin-btn-outline">Logout</button></nav>
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li><a href="applications.html">Applications</a></li>
+                <li class="active"><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+        <main class="dashboard-main">
+            <div class="page-header" style="display:flex; justify-content:space-between; align-items:center;">
+                <div>
+                    <h2>Reports & Analytics</h2>
+                    <p>Analyze registrations, job postings, applications, and recruitment performance.</p>
+                </div>
+                <button onclick="window.print()" class="btn btn-primary" style="background:var(--primary-color);">Print Report</button>
+            </div>
+            
+            <div class="summary-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1.5rem;">
+                <div class="summary-card admin-stat">
+                    <h3 id="reportUsers">0</h3><p>Total Registered Citizens</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="reportJobs">0</h3><p>Active Job Postings</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="reportApps">0</h3><p>Total Applications Received</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="reportSuccess" style="color:#28a745;">0%</h3><p>Success (Approved) Rate</p>
+                </div>
+            </div>
+
+            <div class="admin-panel" style="margin-top:2rem;">
+                <h3 style="border-bottom: 2px solid #eee; padding-bottom:1rem;">Distribution by District</h3>
+                <div id="districtStats" style="padding-top:1rem;">
+                    <p style="color:#888;">Analyzing geographic clusters...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../../js/admin/admin.js"></script>
+    <script src="../../js/admin/reports.js"></script>
+</body>
+</html>

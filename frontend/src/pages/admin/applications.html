@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pipeline Review - GovCareers Admin</title>
+    <!-- Leverages exactly synchronized styles natively limiting redundant downloads -->
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="dashboard-body admin-theme">
+    
+    <nav class="dashboard-navbar" style="background:#1a1e23;"><div class="nav-brand">GovCareers Admin Dashboard</div><button id="adminLogoutBtn" class="btn btn-sm admin-btn-outline">Logout</button></nav>
+    
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li class="active"><a href="applications.html">Applications</a></li>
+                <li><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+        
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Manage Applications</h2>
+                <p>Review job applications, update candidate status, and manage recruitment decisions.</p>
+            </div>
+            
+            <!-- Standard Alert Intercept Structure natively embedded -->
+            <div id="appAlert" class="alert"></div>
+
+            <div class="admin-panel" style="padding:0; overflow-x:auto;">
+                <table class="data-table" id="appsTable">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%">Applicant Name</th>
+                            <th style="width: 20%">Job Applied</th>
+                            <th style="width: 10%">Resume / Skills</th>
+                            <th style="width: 15%">Application Status</th>
+                            <th style="width: 25%">Remarks / Feedback</th>
+                            <th style="width: 10%; text-align:right;">Actions</th>
+                        </tr>
+                    </thead>
+                    
+                    <tbody id="appsTableBody">
+                        <!-- Javascript DOM dynamically maps Spring Entity Arrays inside this matrix safely -->
+                        <tr><td colspan="6" style="text-align:center;">Loading applications...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- Integrated Artifact Inspection Modal -->
+    <div id="artifactModal" class="modal" style="display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.6); align-items:center; justify-content:center;">
+        <div class="modal-content" style="background:white; padding:2rem; border-radius:12px; max-width:600px; width:90%; max-height:80vh; overflow-y:auto; box-shadow:0 10px 30px rgba(0,0,0,0.3);">
+            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; padding-bottom:1rem; margin-bottom:1.5rem;">
+                <h3 id="modalUserName" style="margin:0;">Citizen Artifacts</h3>
+                <span onclick="document.getElementById('artifactModal').style.display='none'" style="cursor:pointer; font-size:1.5rem; color:#888;">&times;</span>
+            </div>
+            <div id="modalArtifactList">
+                <p>Querying storage nodes...</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scripts isolate general dashboard login from specific API mutations effortlessly -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../../js/supabaseClient.js"></script>
+    <script src="../../js/admin/admin.js"></script>
+    <script src="../../js/admin/admin-apps.js"></script>
+</body>
+</html>

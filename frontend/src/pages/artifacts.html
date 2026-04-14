@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Artifacts - GovCareers</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <style>
+        .artifact-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: box-shadow 0.2s;
+        }
+        .artifact-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .artifact-info h4 { margin: 0 0 0.5rem 0; color: var(--primary-color); }
+        .artifact-info p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); }
+        .upload-section {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 2px dashed #dee2e6;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body class="dashboard-body">
+
+    <nav class="dashboard-navbar">
+        <div class="nav-brand"><a href="user-dashboard.html" style="color:white;text-decoration:none;">GovCareers Portal</a></div>
+        <div class="nav-profile">
+            <span id="navUserName">Verifying Artifacts...</span>
+            <button id="logoutBtn" class="btn btn-secondary btn-sm" style="background:#dc3545;">Secure Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li><a href="user-dashboard.html">Dashboard Status</a></li>
+                <li><a href="jobs.html">Search Openings</a></li>
+                <li><a href="my-applications.html">My Application Pipeline</a></li>
+                <li><a href="profile.html">Security & Profile Settings</a></li>
+                <li class="active"><a href="artifacts.html">Document Artifacts</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Digital Artifact Repository</h2>
+                <p>Upload and manage your official CVs, certificates, and identity documents securely in the state cloud.</p>
+            </div>
+
+            <div id="artifactAlert" class="alert"></div>
+
+            <div class="upload-section">
+                <h3>Submit New Artifact</h3>
+                <p>Supported: PDF, DOCX, JPG (Max 5MB)</p>
+                <input type="file" id="artifactFile" style="display:none;">
+                <button onclick="document.getElementById('artifactFile').click()" class="btn btn-primary" style="margin-top: 1rem; background:var(--secondary-color);">Select File Segment</button>
+                <div id="selectedFileName" style="margin-top:0.5rem; font-weight:600; color:var(--primary-color);"></div>
+                <button id="uploadBtn" class="btn btn-primary" style="margin-top: 1rem; display:none;">Execute Upload Sequence</button>
+            </div>
+
+            <div class="artifact-list-container">
+                <h3>Saved Configurations</h3>
+                <div id="artifactList" class="artifact-list">
+                    <p style="color:var(--text-secondary);">Querying artifact nodes...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabaseClient.js"></script>
+    <script src="../js/artifacts.js"></script>
+</body>
+</html>

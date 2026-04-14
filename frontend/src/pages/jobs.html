@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Job Allocations - GovCareers</title>
+    <!-- Master aesthetic bindings properly coupled to the core dashboard -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/jobs.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Unified Authorization Security Bar -->
+    <nav class="dashboard-navbar">
+        <div class="nav-brand"><a href="user-dashboard.html" style="color:white;text-decoration:none;">GovCareers Portal</a></div>
+        <div class="nav-profile">
+            <span id="navUserName">Authenticating User...</span>
+            <button id="logoutBtn" class="btn btn-secondary btn-sm" style="background:#dc3545;">Secure Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <!-- Intelligent Sidebar Navigating Native Scope -->
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li><a href="user-dashboard.html">Dashboard Status</a></li>
+                <li class="active"><a href="jobs.html">Search Openings</a></li>
+                <li><a href="my-applications.html">My Application Pipeline</a></li>
+                <li><a href="profile.html">Security & Profile Settings</a></li>
+                <li><a href="artifacts.html">Document Artifacts</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Real-Time Filter Output Area -->
+        <main class="dashboard-main">
+            <!-- Native Multi-Variable Structural Filter -->
+            <div class="filter-panel">
+                <h3>Advanced Target Isolation</h3>
+                <form id="filterForm">
+                    <div class="filter-grid">
+                        <div class="form-group">
+                            <label for="district">Geographic District</label>
+                            <input type="text" id="district" class="form-control" placeholder="e.g. Metro Area">
+                        </div>
+                        <div class="form-group">
+                            <label for="employmentType">Contract Limit</label>
+                            <select id="employmentType" class="form-control">
+                                <option value="">Accepting Any</option>
+                                <option value="FULL_TIME">Standard Full Time</option>
+                                <option value="PART_TIME">Reduced Part Time</option>
+                                <option value="CONTRACT">Independent Contractor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="skill">Technical Keyword Search</label>
+                            <input type="text" id="skill" class="form-control" placeholder="e.g. Software, Logistics">
+                        </div>
+                    </div>
+                    <div class="filter-actions">
+                        <button type="submit" class="btn btn-primary" style="background:var(--secondary-color);">Run Filters</button>
+                        <button type="button" id="clearFiltersBtn" class="btn btn-secondary" style="background:#6c757d;">Reset Matrix</button>
+                    </div>
+                </form>
+            </div>
+
+            <h2 style="margin-bottom: 1rem;">Registered Live Positions</h2>
+            
+            <!-- Dynamic Grid Receiver Map -->
+            <div id="jobsList" class="jobs-cards-grid">
+                <p>Establishing secure connection to backend...</p>
+                <!-- Application Javascript binds `.job-card` logic natively right here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Isolated Filter Engine binding logic specifically to DOM restrictions -->
+    <script src="../js/jobs.js"></script>
+</body>
+</html>

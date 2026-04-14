@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Post Role - GovCareers Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css"> <!-- Standard Admin Style -->
+    <link rel="stylesheet" href="../../css/post-job.css"> <!-- Isolated Redesign Style -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-body admin-theme">
+    
+    <nav class="dashboard-navbar" style="background:#1a1e23; border-bottom:1px solid #2d3436;">
+        <div class="nav-brand" style="color:#fff;">GovCareers Admin Dashboard</div>
+        <button id="adminLogoutBtn" class="btn btn-sm admin-btn-outline">Logout Session</button>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li class="active"><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li><a href="applications.html">Applications</a></li>
+                <li><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main" style="padding: 2.5rem;">
+            <div class="page-header" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.75rem; color: #1a1e23; font-weight: 700;">Post New Vacancy</h2>
+                <p style="color: #636e72;">Configure and deploy a new employment node to the public citizen portal.</p>
+            </div>
+
+            <div class="saas-container">
+                <div id="postJobAlert" class="alert" style="margin-bottom: 1.5rem; display:none;"></div>
+                
+                <form id="postJobForm">
+                    
+                    <div class="saas-section">
+                        <div style="font-weight:700; color:#1a1e23; margin-bottom:1.5rem; font-size:1.1rem; border-bottom:1px solid #eee; padding-bottom:0.5rem;">01. Position Information</div>
+                        <div class="saas-grid">
+                            <div class="form-group">
+                                <label class="saas-label">Job Title</label>
+                                <input type="text" id="title" class="saas-input" required placeholder="e.g. Senior Office Clerk">
+                            </div>
+                            <div class="form-group">
+                                <label class="saas-label">Department</label>
+                                <input type="text" id="adminDepartment" class="saas-input" required placeholder="e.g. Health Department">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="saas-section">
+                        <div style="font-weight:700; color:#1a1e23; margin-bottom:1.5rem; font-size:1.1rem; border-bottom:1px solid #eee; padding-bottom:0.5rem;">02. Location & Type</div>
+                        <div class="saas-grid">
+                            <div class="form-group">
+                                <label class="saas-label">Target District</label>
+                                <input type="text" id="district" class="saas-input" placeholder="Select district...">
+                            </div>
+                            <div class="form-group">
+                                <label class="saas-label">Urban Body</label>
+                                <select id="urbanBodyType" class="saas-input">
+                                    <option value="MUNICIPAL_CORPORATION">Municipal Corporation</option>
+                                    <option value="MUNICIPALITY">Municipality</option>
+                                    <option value="TOWN_PANCHAYAT">Town Panchayat</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div style="margin-top:1.5rem;">
+                            <label class="saas-label">Employment Tenure</label>
+                            <select id="employmentType" class="saas-input" style="width: calc(50% - 0.75rem);">
+                                <option value="FULL_TIME">Full Time</option>
+                                <option value="CONTRACT">Contract</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="saas-section">
+                        <div style="font-weight:700; color:#1a1e23; margin-bottom:1.5rem; font-size:1.1rem; border-bottom:1px solid #eee; padding-bottom:0.5rem;">03. Requirements & Pay</div>
+                        <div class="form-group" style="margin-bottom:1.5rem;">
+                            <label class="saas-label">Job Description</label>
+                            <textarea id="description" class="saas-input" rows="5" required placeholder="Describe the role..."></textarea>
+                        </div>
+                        <div class="saas-grid">
+                            <div class="form-group">
+                                <label class="saas-label">Pay Scale</label>
+                                <input type="text" id="salaryRange" class="saas-input" placeholder="e.g. $45k - $60k">
+                            </div>
+                            <div class="form-group">
+                                <label class="saas-label">Min. Qualification</label>
+                                <input type="text" id="qualification" class="saas-input" placeholder="e.g. Degree">
+                            </div>
+                        </div>
+                        <div style="margin-top:1.5rem;">
+                            <label class="saas-label">Required Skills</label>
+                            <input type="text" id="skill" class="saas-input" placeholder="e.g. Excel, Python">
+                        </div>
+                    </div>
+
+                    <div style="text-align:right; margin-top:3rem;">
+                        <button type="submit" class="saas-button">Deploy Job Vacancy</button>
+                    </div>
+
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/admin/admin.js"></script>
+    <script src="../../js/admin/admin-jobs.js"></script>
+</body>
+</html>

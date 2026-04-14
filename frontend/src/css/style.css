@@ -1,0 +1,47 @@
+@import url('variables.css');
+@import url('components/navbar.css');
+@import url('components/buttons.css');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Base Typographics */
+h1, h2, h3 { color: var(--primary-color); margin-bottom: 1rem; }
+p { margin-bottom: 1rem; }
+a { text-decoration: none; color: var(--primary-color); transition: 0.2s ease; }
+a:hover { text-decoration: underline; color: var(--primary-hover); }
+
+/* Global Alert System */
+.alert {
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: var(--border-radius-sm);
+  display: none;
+  font-weight: 500;
+}
+.alert.error {
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+}
+.alert.success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badbcc;
+}

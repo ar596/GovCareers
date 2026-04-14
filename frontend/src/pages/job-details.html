@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Details - GovCareers</title>
+    <!-- Leverages specific architectural overlaps from the core CSS packages natively -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/jobs.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Global Top Nav Intercept Window -->
+    <nav class="dashboard-navbar">
+        <div class="nav-brand"><a href="user-dashboard.html" style="color:white;text-decoration:none;">GovCareers Portal</a></div>
+        <div class="nav-profile">
+            <span id="navUserName">Synchronizing...</span>
+        </div>
+    </nav>
+    
+    <div class="container" style="padding: 2rem 0; max-width: 900px;">
+        <a href="jobs.html" class="back-link" style="color:var(--text-secondary);">← Retract to Listing Array</a>
+        
+        <!-- Safely injects detailed parameters bypassing memory overrides -->
+        <div id="jobDetailsContainer" class="job-details-wrapper">
+             <p style="color:var(--text-secondary);">Fetching parameters directly from Spring Hibernate Server...</p>   
+        </div>
+        
+        <!-- Application Submission Action Block cleanly hidden until authorized -->
+        <div id="applyContainer" class="apply-container" style="display:none;">
+            <h3 style="border-bottom:none; margin-bottom:1rem;">Submit Official Application Pipeline</h3>
+            <p style="color:var(--text-secondary); margin-bottom: 1.5rem;">Your native profile (Name, District, Email) is already linked natively by the system.</p>
+            
+            <!-- Realtime DOM validation messages -->
+            <div id="applyAlert" class="alert"></div>
+            
+            <form id="applyForm">
+                <div class="form-group">
+                    <label for="resumeUrl">Insert Profile CV Target (LinkedIn, Portfolio, Drive Link)</label>
+                    <input type="url" id="resumeUrl" class="form-control" placeholder="https://..." style="background:white;" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="background:var(--primary-color);">Lock Database Application Config</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Asynchronous detail logic separated safely from generic lists -->
+    <script src="../js/job-details.js"></script>
+</body>
+</html>

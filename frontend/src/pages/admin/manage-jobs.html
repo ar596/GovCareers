@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Logic - GovCareers Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="dashboard-body admin-theme">
+    <nav class="dashboard-navbar" style="background:#1a1e23;"><div class="nav-brand">GovCareers Admin Dashboard</div><button id="adminLogoutBtn" class="btn btn-sm admin-btn-outline">Logout</button></nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li><a href="applications.html">Applications</a></li>
+                <li class="active"><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Registered Citizens</h2>
+                <p>View and manage all citizens registered in the employment portal.</p>
+            </div>
+
+            <div class="admin-panel" style="padding:0; overflow-x:auto;">
+                <table class="data-table" id="jobsTable">
+                    <thead>
+                        <tr>
+                            <th style="width:18%;">Citizen Name</th>
+                            <th style="width:25%;">Email Address</th>
+                            <th style="width:15%;">Mobile Number</th>
+                            <th style="width:22%;">Location / District</th>
+                            <th style="width:10%;">Status</th>
+                            <th style="width:10%; text-align:right;">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="jobsTableBody">
+                        <tr><td colspan="6" style="text-align:center;">Loading registered citizens...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/admin/admin-jobs.js"></script>
+</body>
+</html>

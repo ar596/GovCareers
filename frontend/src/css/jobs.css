@@ -1,0 +1,98 @@
+/* Dedicated Filter Panel Aesthetic */
+.filter-panel {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    margin-bottom: 2.5rem;
+}
+.filter-panel h3 { margin-bottom: 1.5rem; color: var(--primary-color); border-bottom: 1px solid #eee; padding-bottom: 0.75rem;}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+.filter-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    border-top: 1px solid #eee;
+    padding-top: 1.25rem;
+}
+
+/* Intelligent Job Array Grid formatting gracefully */
+.jobs-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+.job-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+.job-card:hover { 
+    transform: translateY(-4px); 
+    box-shadow: var(--shadow-md); 
+    border-color: var(--primary-color);
+}
+.job-title { font-size: 1.25rem; font-weight: 700; color: var(--primary-color); margin-bottom: 0.2rem;}
+.job-department { font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem; font-weight: 600;}
+.job-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+
+.tag { 
+    background: #eef2f6; 
+    color: var(--primary-hover); 
+    padding: 0.35rem 0.6rem; 
+    border-radius: 4px; 
+    font-size: 0.75rem; 
+    font-weight: 700; 
+    text-transform: uppercase;
+}
+.job-desc { flex-grow: 1; font-size: 0.95rem; line-height: 1.6; color:#555; margin-bottom: 1.25rem;}
+.job-actions { display: flex; gap: 0.8rem; margin-top: auto; border-top: 1px solid #eee; padding-top: 1.25rem;}
+
+/* Exclusive Job Detail Component Maps */
+.back-link { display: inline-block; margin-bottom: 1.5rem; font-weight: 600; font-size: 0.95rem; transition:color 0.2s;}
+.back-link:hover { color: var(--primary-color) !important; text-decoration:none;}
+
+.job-details-wrapper {
+    background: white;
+    padding: 3.5rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    margin-bottom: 2rem;
+}
+.job-details-header { border-bottom: 1px solid #eee; padding-bottom: 1.5rem; margin-bottom: 2rem;}
+.job-details-title { font-size: 2.25rem; color: var(--primary-color); margin-bottom: 0.5rem; line-height:1.2;}
+
+.j-label { font-weight: 600; color: var(--primary-color); display: inline-block; width: 170px; }
+.j-val { color: var(--text-primary); font-weight:500;}
+
+.details-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 1.25rem; 
+    margin-top: 1.5rem; 
+    background: #fdfdfd; 
+    padding: 2rem; 
+    border-radius: var(--border-radius-sm); 
+    border: 1px solid #eee;
+}
+
+.apply-container {
+    background: #fdfdfd;
+    padding: 3rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--primary-color);
+    box-shadow: inset 0 3px 0 var(--primary-color);
+}

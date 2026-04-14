@@ -1,0 +1,62 @@
+/* modern-post-job.css - Exclusive styles for the Post Job Redesign */
+
+.saas-container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    padding: 2.5rem !important;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.saas-section {
+    margin-bottom: 2.5rem;
+}
+
+.saas-label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-bottom: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.saas-input {
+    width: 100%;
+    padding: 0.85rem 1.1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background: #fff;
+    transition: all 0.2s;
+}
+
+.saas-input:focus {
+    outline: none;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.1);
+}
+
+.saas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.saas-button {
+    background: #0ea5e9;
+    color: white;
+    padding: 0.85rem 2.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(14, 165, 233, 0.3);
+}
+
+.saas-button:hover {
+    background: #0284c7;
+}

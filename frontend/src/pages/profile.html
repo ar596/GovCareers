@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Config - GovCareers</title>
+    <!-- Inherits exact visual consistency mapped by system -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/profile.css">
+    <!-- Leaflet Map Aesthetics -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        #map { height: 300px; border-radius: 8px; margin-bottom: 1rem; border: 1px solid #ddd; z-index: 1;}
+        .map-instruction { font-size: 0.85rem; color: var(--secondary-color); font-weight: 600; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body class="dashboard-body">
+
+    <nav class="dashboard-navbar">
+        <div class="nav-brand"><a href="user-dashboard.html" style="color:white;text-decoration:none;">GovCareers Portal</a></div>
+        <div class="nav-profile">
+            <span id="navUserName">Verifying...</span>
+            <button id="logoutBtn" class="btn btn-secondary btn-sm" style="background:#dc3545;">Secure Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li><a href="user-dashboard.html">Dashboard Status</a></li>
+                <li><a href="jobs.html">Search Openings</a></li>
+                <li><a href="my-applications.html">My Application Pipeline</a></li>
+                <li class="active"><a href="profile.html">Security & Profile Settings</a></li>
+                <li><a href="artifacts.html">Document Artifacts</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Native Information Config</h2>
+                <p>Maintain your local parameters safely. Adjusting your District will permanently manipulate algorithms controlling your immediate recommended arrays.</p>
+            </div>
+
+            <div class="profile-container">
+                <div id="profileAlert" class="alert"></div>
+                
+                <form id="profileForm">
+                    <div class="form-section">
+                        <h3 class="section-title">Core Identity Protocol</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Given Name</label>
+                                <input type="text" id="firstName" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Surname Identity</label>
+                                <input type="text" id="lastName" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Digital Key Vector (Email)</label>
+                                <!-- Email explicitly restricted matching database mapping principles properly -->
+                                <input type="email" id="email" class="form-control" readonly style="background:#f4f6f9; color:#666; cursor:not-allowed;">
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Standard Communication Map</label>
+                                <input type="tel" id="mobile" class="form-control" pattern="[0-9]{10,15}" title="Standardize 10+ constraints properly" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section" style="margin-top:2.5rem;">
+                        <h3 class="section-title">Matrix Configurations (Highly Useful)</h3>
+                        <div class="form-group">
+                            <label for="district">Geographic District String Target</label>
+                            <div class="map-instruction">📍 Click on the map or use the button to isolate your district:</div>
+                            <div style="display:flex; gap:10px; margin-bottom:10px;">
+                                <button type="button" id="locateUserBtn" class="btn btn-sm" style="background:var(--primary-color); color:white; border:none; display:flex; align-items:center; gap:5px;">
+                                    <span>📍</span> Use My Current Location
+                                </button>
+                                <input type="text" id="mapSearch" class="form-control" placeholder="Search for city/place..." style="margin:0; flex-grow:1;">
+                            </div>
+                            <div id="map" style="height:350px; border:2px solid #eee; background:#f9f9f9; margin-bottom:15px;"></div>
+                            <input type="text" id="district" class="form-control" placeholder="Selected District will appear here..." readonly style="
+                                background: #f8f9fa; 
+                                border: 2px solid var(--primary-color); 
+                                width: 100%; 
+                                font-weight: 600; 
+                                color: var(--primary-color);
+                                padding: 15px;
+                                font-size: 1.1rem;
+                                border-radius: 8px;
+                                cursor: default;
+                                box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+                            ">
+                            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.6rem;">Check the box above to ensure your geographic profile is perfectly synchronized with the cloud.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions" style="margin-top: 3rem; border-top: 1px solid #eee; padding-top: 1.5rem;">
+                        <button type="submit" class="btn btn-primary" style="padding: 0.85rem 3rem; background:var(--secondary-color); box-shadow:var(--shadow-sm); font-size:1.1rem;">Lock & Synchronize Database Node</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- DOM Interaction Scripts -->
+    <!-- Map Engine Script -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/profile.js"></script>
+</body>
+</html>

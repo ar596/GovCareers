@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Command Center - GovCareers Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="dashboard-body admin-theme">
+    
+    <nav class="dashboard-navbar" style="background:#1a1e23;">
+        <div class="nav-brand" style="color:#f8f9fa;">GovCareers Admin Dashboard</div>
+        <div class="nav-profile">
+            <span id="navUserName" style="color:#dc3545; font-family:monospace;">Admin User</span>
+            <button id="adminLogoutBtn" class="btn btn-sm" style="background:transparent; border:1px solid #dc3545; color:#dc3545;">Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li class="active"><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li><a href="applications.html">Applications</a></li>
+                <li><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Recruitment Overview</h2>
+                <p>Monitor citizen registrations, job postings, and application progress in one place.</p>
+            </div>
+
+            <!-- Inherits robust grid CSS directly from the dashboard framework safely -->
+            <div class="summary-grid">
+                <div class="summary-card admin-stat">
+                    <h3 id="statUsers">0</h3><p>Registered Citizens</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="statJobs">0</h3><p>Jobs Posted</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="statApps">0</h3><p>Applications Received</p>
+                </div>
+                <div class="summary-card admin-stat">
+                    <h3 id="statApproved" style="color:#28a745;">0</h3><p>Approved Candidates</p>
+                </div>
+            </div>
+
+            <div class="bottom-grid">
+                <div class="panel" style="grid-column: 1 / -1;">
+                    <h3 style="border-bottom: 2px solid #eee; padding-bottom:1rem;">Recent Activity</h3>
+                    <div id="activityFeed" class="activity-feed-grid">
+                        <p style="color:var(--text-secondary); font-family:monospace;">Loading activity...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../js/admin/admin.js"></script>
+</body>
+</html>

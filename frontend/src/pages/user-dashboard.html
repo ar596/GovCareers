@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Dashboard - GovCareers</title>
+    <!-- Loads global aesthetics then dashboard specific metrics natively -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sticky Top Navbar strictly for signed-in sessions -->
+    <nav class="dashboard-navbar">
+        <div class="nav-brand">GovCareers Portal</div>
+        <div class="nav-profile" style="display:flex; align-items:center;">
+            <span id="navUserLocation" title="Hover to see full location details" style="
+                max-width: 250px; 
+                white-space: nowrap; 
+                overflow: hidden; 
+                text-overflow: ellipsis; 
+                background: rgba(255,255,255,0.1); 
+                padding: 6px 12px; 
+                border-radius: 20px; 
+                margin-right: 1.5rem; 
+                font-size: 0.85rem; 
+                color: #fff; 
+                border: 1px solid rgba(255,255,255,0.2);
+                cursor: help;">
+                📍 Loading...
+            </span>
+            <span id="navUserName" style="margin-right:1rem;">Authenticating Matrix...</span>
+            <button id="logoutBtn" class="btn btn-secondary btn-sm" style="background:#dc3545;">Secure Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <!-- Persistent Side Navigation Panel -->
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li class="active"><a href="user-dashboard.html">Dashboard Status</a></li>
+                <li><a href="jobs.html">Search Openings</a></li>
+                <li><a href="my-applications.html">My Application Pipeline</a></li>
+                <li><a href="profile.html">Security & Profile Settings</a></li>
+                <li><a href="artifacts.html">Document Artifacts</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Real-Time Injection Output -->
+        <main class="dashboard-main">
+            
+            <div class="welcome-container">
+                <!-- Intelligent Welcome Display -->
+                <div class="welcome-card">
+                    <h2 id="welcomeText">Welcome structure offline.</h2>
+                    <p>Track your submitted applications, easily discover state jobs mapped exactly to your geographic qualifications, and serve your district.</p>
+                    <div class="quick-actions">
+                        <a href="jobs.html" class="btn btn-primary" style="background:var(--secondary-color);">Search District Jobs</a>
+                        <a href="artifacts.html" class="btn btn-secondary" style="background:rgba(255,255,255,0.2);">Upload Document Artifacts</a>
+                    </div>
+                </div>
+                
+                <!-- Dynamic Profile Metric Widget -->
+                <div class="profile-card">
+                    <h3>Profile Integrity Status</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="profileProgress" style="width: 10%;"></div>
+                    </div>
+                    <p id="profileStatusText" style="font-weight: 500;">Calculating configuration mappings...</p>
+                </div>
+            </div>
+
+            <!-- Dashboard Analytics Quadrant -->
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h3 id="statAvailable">0</h3>
+                    <p>Total Local Openings</p>
+                </div>
+                <div class="summary-card">
+                    <h3 id="statApplied">0</h3>
+                    <p>Submissions Received</p>
+                </div>
+                <div class="summary-card">
+                    <h3 id="statShortlisted" style="color:var(--secondary-color);">0</h3>
+                    <p>Shortlisted / Screened</p>
+                </div>
+                <div class="summary-card">
+                    <h3 id="statPending" style="color:orange;">0</h3>
+                    <p>Pending Review State</p>
+                </div>
+            </div>
+
+            <!-- Deep Feature Breakdown Vectors -->
+            <div class="bottom-grid">
+                
+                <!-- AI Matched Logic Component Container -->
+                <div class="panel jobs-panel">
+                    <h3>Recommended Local Allocations</h3>
+                    <div id="recommendedJobsList" class="jobs-list">
+                        <p class="loading-text" style="color:var(--text-secondary);">Querying backend architecture...</p>
+                        <!-- Spring REST JSON dynamically mapped here -->
+                    </div>
+                </div>
+
+                <!-- Live Notification Emulation Interface -->
+                <div class="panel notifications-panel">
+                    <h3>Government System Alerts</h3>
+                    <div id="notificationsList" class="notifications-list">
+                        <!-- Instantly loads fixed elements serving as UI placeholders for future dynamic links -->
+                        <div class="notification-item">
+                            <span class="dot unread"></span>
+                            <div>
+                                <p style="margin:0; font-weight:600;">System Administrative Alert</p>
+                                <p class="text-sm">Welcome aboard. By default your location matches the entire province. Connect your District inside the profile settings for precision alerts!</p>
+                            </div>
+                        </div>
+                         <div class="notification-item">
+                            <span class="dot" style="background:var(--secondary-color);"></span>
+                            <div>
+                                <p style="margin:0; font-weight:600;">Registration Processed</p>
+                                <p class="text-sm">Citizen profile setup correctly completed. Auth systems active.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Isolated Dashboard specific JS files -->
+    <!-- (Using an absolute API pointer natively over api.js for Dashboard optimization isolation) -->
+    <script src="../js/user-dashboard.js"></script>
+</body>
+</html>

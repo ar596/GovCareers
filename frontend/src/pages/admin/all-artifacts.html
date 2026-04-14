@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Artifacts - GovCareers Admin</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+    <style>
+        .artifact-admin-card {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .user-tag {
+            font-size: 0.75rem;
+            background: #f0f0f0;
+            padding: 2px 8px;
+            border-radius: 10px;
+            color: #666;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body class="dashboard-body admin-theme">
+
+    <nav class="dashboard-navbar" style="background:#1a1e23;">
+        <div class="nav-brand">GovCareers Admin Dashboard</div>
+        <button id="adminLogoutBtn" class="btn btn-sm admin-btn-outline">Logout</button>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar admin-sidebar">
+            <ul class="sidebar-links">
+                <li><a href="admin-dashboard.html">Dashboard Overview</a></li>
+                <li><a href="post-job.html">Post New Job</a></li>
+                <li><a href="manage-jobs.html">Registered Citizens</a></li>
+                <li><a href="applications.html">Applications</a></li>
+                <li class="active"><a href="all-artifacts.html">Global Artifacts</a></li>
+                <li><a href="reports.html">Reports & Analytics</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Global Artifact Repository</h2>
+                <p>Monitor and inspect all digital configurations uploaded by citizens across the state cloud.</p>
+            </div>
+
+            <div class="admin-panel">
+                <div id="allArtifactsList" class="artifact-list">
+                    <p style="color:var(--text-secondary); font-family:monospace;">Querying all storage nodes...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../../js/supabaseClient.js"></script>
+    <script src="../../js/admin/all-artifacts.js"></script>
+</body>
+</html>

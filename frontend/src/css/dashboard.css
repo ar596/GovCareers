@@ -1,0 +1,166 @@
+/* Overriding core global properties smoothly for Dashboard Layouts */
+.dashboard-body {
+    background-color: #f4f6f9;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Dashboard Global Navbar properties */
+.dashboard-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 1rem 2.5rem;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.nav-brand { font-size: 1.35rem; font-weight: bold; letter-spacing: 0.5px; }
+.nav-profile { display: flex; align-items: center; gap: 1.5rem; font-weight: 500; }
+.btn-sm { padding: 0.4rem 1rem; font-size: 0.85rem; border-radius: 4px; }
+
+/* Structural CSS Grids & Flexboxes */
+.dashboard-layout {
+    display: flex;
+    min-height: calc(100vh - 65px);
+}
+
+.sidebar {
+    width: 260px;
+    background-color: var(--surface-color);
+    border-right: 1px solid var(--border-color);
+    padding: 2.5rem 0;
+}
+.sidebar-links { list-style: none; padding:0; margin:0;}
+.sidebar-links li a {
+    display: block;
+    padding: 1rem 2.5rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    transition: all 0.2s;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+}
+.sidebar-links li a:hover { background-color: #f8f9fa; color: var(--primary-color); }
+.sidebar-links li.active a { background-color: #e6f0fa; color: var(--primary-color); border-left-color: var(--primary-color); }
+
+.dashboard-main {
+    flex: 1;
+    padding: 2.5rem;
+    overflow-y: auto;
+}
+
+/* Main UI Components natively handling DOM injection logic cleanly */
+.welcome-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.welcome-card {
+    background: linear-gradient(135deg, var(--primary-color), #092c4c);
+    color: white;
+    padding: 2.5rem;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-md);
+}
+.welcome-card h2 { color: white; margin-bottom: 0.75rem; font-size:1.8rem; }
+.welcome-card p { opacity: 0.85; margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.4;}
+.quick-actions { display: flex; gap: 1rem; }
+
+.profile-card {
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+    margin: 1.25rem 0;
+    overflow: hidden;
+}
+.progress-fill { height: 100%; background-color: orange; transition: width 0.8s ease-out, background-color 0.8s ease-out;}
+
+/* Responsive Stat Containers */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.summary-card {
+    background: white;
+    padding: 1.75rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    transition: transform 0.2s;
+}
+.summary-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--primary-color);}
+.summary-card h3 { font-size: 2.75rem; margin-bottom: 0.25rem; color: var(--primary-color); }
+.summary-card p { font-size: 0.95rem; color: var(--text-secondary); margin: 0; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;}
+
+/* Segmented Information Arrays */
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+.panel {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+.panel h3 { font-size: 1.2rem; border-bottom: 1px solid #eee; padding-bottom: 1rem; margin-bottom: 1.5rem; color:var(--text-primary); }
+
+.job-item {
+    padding: 1.25rem;
+    border: 1px solid #eee;
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fafafa;
+    transition: all 0.2s ease;
+}
+.job-item:hover { border-color: var(--primary-color); background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.05);}
+.job-item h4 { margin-bottom: 0.4rem; color: var(--primary-color); font-size:1.1rem;}
+.job-item p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); font-weight:500;}
+
+/* Dynamic Event Rendering */
+.notifications-list { display: flex; flex-direction: column; gap: 1.25rem; }
+.notification-item { display: flex; align-items: flex-start; gap: 1rem; border-bottom: 1px solid #eee; padding-bottom: 1.25rem; }
+.notification-item:last-child { border-bottom:none; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background-color: #ccc; margin-top: 6px; flex-shrink: 0; }
+.dot.unread { background-color: var(--error-color); box-shadow: 0 0 5px rgba(220,53,69,0.5);}
+.text-sm { font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.35rem; line-height: 1.5; }
+
+/* Responsive Grid Cascading Logic */
+@media (max-width: 1024px) {
+    .dashboard-layout { flex-direction: column; }
+    .sidebar { width: 100%; border-right: none; border-bottom: 1px solid var(--border-color); padding: 0.5rem 0; background:white;}
+    .sidebar-links { display: flex; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;}
+    .sidebar-links li a { padding: 1rem 1.5rem; border-left:none; border-bottom:3px solid transparent;}
+    .sidebar-links li.active a { border-left:none; border-bottom-color: var(--primary-color); }
+    
+    .welcome-container { grid-template-columns: 1fr; }
+    .summary-grid { grid-template-columns: repeat(2, 1fr); }
+    .bottom-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+    .dashboard-main { padding: 1.5rem 1rem;}
+    .summary-grid { grid-template-columns: 1fr; }
+    .quick-actions { flex-direction: column; }
+    .job-item { flex-direction: column; align-items: flex-start; gap: 1rem;}
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Pipeline - GovCareers</title>
+    <!-- Loads all master CSS constraints effectively encapsulating generic and explicit logic together -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Global Interface -->
+    <nav class="dashboard-navbar">
+        <div class="nav-brand"><a href="user-dashboard.html" style="color:white;text-decoration:none;">GovCareers Portal</a></div>
+        <div class="nav-profile">
+            <span id="navUserName">Authenticating...</span>
+            <button id="logoutBtn" class="btn btn-secondary btn-sm" style="background:#dc3545;">Secure Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <!-- Native Tracking Menu -->
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li><a href="user-dashboard.html">Dashboard Status</a></li>
+                <li><a href="jobs.html">Search Openings</a></li>
+                <li class="active"><a href="my-applications.html">My Application Pipeline</a></li>
+                <li><a href="profile.html">Security & Profile Settings</a></li>
+                <li><a href="artifacts.html">Document Artifacts</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Display Panel safely overriding native overflows -->
+        <main class="dashboard-main">
+            <div class="page-header">
+                <h2>Citizen Pipeline Activity</h2>
+                <p>Track your submitted files natively, and rapidly review immediate feedback logs dropped seamlessly by the local State Administrative branches.</p>
+            </div>
+
+            <div class="applications-container">
+                <div id="applicationsList" class="applications-grid">
+                    <p style="color:var(--text-secondary); font-size:1.1rem;">Interfacing with DB Node...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Separated JS executing dynamically within the DOM architecture purely -->
+    <script src="../js/my-applications.js"></script>
+</body>
+</html>

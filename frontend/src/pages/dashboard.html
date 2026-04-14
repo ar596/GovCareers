@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting... | GovCareers</title>
+    <style>
+        body { font-family: 'Inter', sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #f8f9fa; color: #333; }
+        .loader { border: 4px solid #f3f3f3; border-top: 4px solid #0056b3; border-radius: 50%; width: 30px; height: 30px; animation: spin 2s linear infinite; margin-right: 15px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const adminId = localStorage.getItem('adminId');
+            const userId = localStorage.getItem('userId');
+            const adminRole = localStorage.getItem('adminRole');
+
+            // Logic to determine which dashboard to show
+            if (adminId && adminRole) {
+                window.location.href = 'admin/admin-dashboard.html';
+            } else if (userId) {
+                window.location.href = 'user-dashboard.html';
+            } else {
+                // If no session found, send to main login
+                window.location.href = 'login.html';
+            }
+        });
+    </script>
+</head>
+<body>
+    <div class="loader"></div>
+    <p>Authenticating session and routing to your command center...</p>
+</body>
+</html>
